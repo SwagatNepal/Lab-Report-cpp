@@ -1,0 +1,168 @@
+//Lab 1: Introduction to classes and objects
+//1.
+//#include<iostream>
+//#include<string.h>
+//using namespace std;
+//class Student
+//{
+//	int rollno;
+//	string name;
+//	string semester;
+//	public:
+//	void getdata()
+//	{
+//		cout<<"Enter roll no:"<<endl;
+//		cin>>rollno;
+//		cout<<"Enter name:"<<endl;
+//		cin>>name;
+//	    cout<<"Enter semester:"<<endl;
+//		cin>>semester;	
+//		}
+//	void displaydata()
+//	{
+//		cout<<"Roll no is:"<<rollno<<endl;
+//		cout<<"Name is:"<<name<<endl;
+//		cout<<"Semester is:"<<semester;
+//	}
+//};
+//int main()
+//{
+//	Student z;
+//	z.getdata();
+//	z.displaydata();
+//	return 0;
+//}
+
+//2.
+//#include<iostream>
+//#define PI 3.14
+//#include<math.h>
+//using namespace std;
+//class Circle{
+//	float r;
+//	public:
+//		void get(){
+//			cout<<"Enter radius of the circle:"<<endl;
+//			cin>>r;
+//			area();
+//			circumference();
+//		}
+//		void area(){
+//			float ar=PI*pow(r,2);
+//			cout<<"The area of the circle is:"<<ar<<endl;
+//		}
+//		void circumference(){
+//			float cir=2*PI*r;
+//			cout<<"The circumference of the circle is:"<<cir<<endl;
+//		}
+//	
+//};
+//int main(){
+//	Circle z;
+//	z.get();
+//	return 0;
+//}
+
+//3.
+//#include<iostream>
+//using namespace std;
+//class Rectangle{
+//	float l;
+//	float b;
+//	public:
+//		void get(){
+//			cout<<"Enter length:"<<endl;
+//			cin>>l;
+//			cout<<"Enter breadth:"<<endl;
+//			cin>>b;
+//			result();
+//		}
+//		void result(){
+//			float area=l*b;
+//			float peremeter=2*(l+b);
+//			cout<<"The area of the rectangle is:"<<area<<endl;
+//			cout<<"The peremeter of the rectangle is:"<<periemeter<<endl;
+//		}
+//};
+//int main()
+//{
+//	Rectangle z;
+//	z.get();
+//	return 0;
+//}
+
+//Lab 2: Access specifiers and data hiding
+//1.
+//#include<string.h>
+//#include<iostream>
+//using namespace std;
+//class Employee{
+//	int employeeid;
+//	string name;
+//	float salary;
+//	public:
+//		void get(){
+//			cout<<"Enter employee id:"<<endl;
+//			cin>>employeeid;
+//			cout<<"Enter Name:"<<endl;
+//			cin>>name;
+//			cout<<"Enter salary"<<endl;
+//			cin>>salary;
+//			put();
+//		}
+//	void put(){
+//		cout<<"Employee ID is:"<<employeeid<<endl;
+//		cout<<"Name is:"<<name<<endl;
+//		cout<<"Salary is:"<<salary<<endl;
+//	}
+//	
+//};
+//int main(){
+//	Employee z;
+//	z.get();
+//	return 0;
+//}
+
+//2.
+//#include<iostream>
+//#include<string.h>
+//using namespace std;
+//class BankAccount{
+//	int AccountNo;
+//	string AccountHolderName;
+//	float Balance;
+//	float deposite;
+//	float withdraw;
+//	public:
+//		void get(){
+//			cout<<"Account Number:"<<endl;
+//			cin>>AccountNo;
+//			cout<<"Account Holder Name:"<<endl;
+//			cin>>AccountHolderName;
+//			cout<<"Your Current Balance:"<<endl;
+//			cin>>Balance;
+//		    Deposite();
+//		    Withdraw();
+//		    Display();
+//		}
+//		public:
+//		void Deposite(){
+//			cout<<"Deposite Your Amount:"<<endl;
+//			cin>>deposite;
+//		}
+//	void Withdraw(){
+//		cout<<"Withdraw Your Amount:"<<endl;
+//		cin>>withdraw;
+//		}
+//	void Display(){
+//		float final=(Balance+deposite)-withdraw;
+//		cout<<"Your Current Balance Is:"<<final<<endl;
+//	}
+//			
+//};
+//int main(){
+//	BankAccount z;
+//	z.get();
+//	return 0;
+//}
+
